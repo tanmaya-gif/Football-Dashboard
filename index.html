@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Football Player Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="hero"><h1>Football Player Dashboard</h1><p>2025/26 Season Analysis</p></div>
+  <svg class="hero-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#0091ea"/><path d="M26.75 13a1 1 0 0 1 .75-1h4.5a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H28a1 1 0 0 1-1-1Z" fill="white"/></svg>
+</header>
+<main>
+<section class="filters" aria-label="Player filters">
+  <label>Search player<input id="search-input" type="search" placeholder="Type a player name"></label>
+  <label>Position<select id="position-filter"><option value="all">All positions</option></select></label>
+  <label>Club<select id="club-filter"><option value="all">All clubs</option></select></label>
+  <label>Nation<select id="nation-filter"><option value="all">All nations</option></select></label>
+</section>
+<section class="summary-cards">
+  <div class="card"><h2>Total Players</h2><p id="total-players">0</p></div>
+  <div class="card"><h2>Total Goals</h2><p id="total-goals">0</p></div>
+  <div class="card"><h2>Average Rating</h2><p id="average-rating">0.0</p></div>
+  <div class="card"><h2>Top Scorer</h2><p id="top-scorer">-</p></div>
+</section>
+<section class="table-container">
+<table id="player-table">
+<thead><tr>
+<th data-sort="name" tabindex="0">Player</th><th data-sort="club" tabindex="0">Club</th><th data-sort="position" tabindex="0">Position</th><th data-sort="age" tabindex="0">Age</th><th data-sort="appearances" tabindex="0">Appearances</th><th data-sort="goals" tabindex="0">Goals</th><th data-sort="assists" tabindex="0">Assists</th><th data-sort="rating" tabindex="0">Rating</th>
+</tr></thead><tbody></tbody>
+</table>
+</section>
+<div class="chart-container">
+<article class="chart-card"><h3>Top 10 Scorers</h3><div id="bar-chart"></div></article>
+<article class="chart-card"><h3>Goals vs Assists</h3><div id="scatter-chart"></div></article>
+</div>
+</main>
+<footer><button id="reset-filters" type="button">Reset Filters</button></footer>
+<div class="modal" id="player-modal" hidden><div class="modal-content" role="dialog" aria-modal="true"><button class="modal-close" id="modal-close">&times;</button><div id="modal-body"></div></div></div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>

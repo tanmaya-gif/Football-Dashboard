@@ -1,0 +1,22 @@
+const players = [
+{ name: "Ethan Cole", club: "Liverpool FC", nation: "England", position: "Forward (FW)", age: 28, appearances: 30, minutes: 2500, goals: 15, assists: 7, shots: 80, passAccuracy: 82.5, rating: 7.6 },
+{ name: "Mateo Silva", club: "Manchester City", nation: "Brazil", position: "Midfielder (MF)", age: 26, appearances: 33, minutes: 2810, goals: 11, assists: 14, shots: 58, passAccuracy: 89.2, rating: 8.1 },
+{ name: "Lucas Bennett", club: "Arsenal FC", nation: "England", position: "Forward (FW)", age: 24, appearances: 35, minutes: 2905, goals: 22, assists: 9, shots: 102, passAccuracy: 78.4, rating: 8.4 },
+{ name: "Diego Moreno", club: "Chelsea FC", nation: "Spain", position: "Defender (DF)", age: 29, appearances: 31, minutes: 2740, goals: 2, assists: 5, shots: 18, passAccuracy: 86.7, rating: 7.2 },
+{ name: "Noah Williams", club: "Manchester United", nation: "England", position: "Goalkeeper (GK)", age: 27, appearances: 34, minutes: 3060, goals: 0, assists: 0, shots: 0, passAccuracy: 74.8, rating: 7.0 },
+{ name: "Rafael Costa", club: "Tottenham Hotspur", nation: "Portugal", position: "Midfielder (MF)", age: 25, appearances: 29, minutes: 2440, goals: 7, assists: 10, shots: 45, passAccuracy: 84.1, rating: 7.5 },
+{ name: "Ibrahim Diallo", club: "Newcastle United", nation: "Senegal", position: "Forward (FW)", age: 23, appearances: 32, minutes: 2600, goals: 18, assists: 6, shots: 88, passAccuracy: 76.3, rating: 7.8 },
+{ name: "Oliver Grant", club: "Aston Villa", nation: "Scotland", position: "Defender (DF)", age: 30, appearances: 36, minutes: 3180, goals: 3, assists: 4, shots: 14, passAccuracy: 83.9, rating: 7.3 },
+{ name: "Thiago Nunes", club: "Brighton & Hove Albion", nation: "Brazil", position: "Midfielder (MF)", age: 22, appearances: 27, minutes: 2100, goals: 6, assists: 8, shots: 36, passAccuracy: 81.6, rating: 7.1 },
+{ name: "Daniel Okafor", club: "West Ham United", nation: "Nigeria", position: "Forward (FW)", age: 26, appearances: 28, minutes: 2260, goals: 12, assists: 5, shots: 64, passAccuracy: 74.9, rating: 7.2 },
+{ name: "Marco Rossi", club: "Inter Milan", nation: "Italy", position: "Defender (DF)", age: 31, appearances: 34, minutes: 3020, goals: 1, assists: 3, shots: 10, passAccuracy: 88.4, rating: 7.4 },
+{ name: "Kylian Laurent", club: "Paris Saint-Germain", nation: "France", position: "Forward (FW)", age: 25, appearances: 31, minutes: 2680, goals: 20, assists: 11, shots: 95, passAccuracy: 80.7, rating: 8.3 },
+{ name: "Tobias Weber", club: "Bayern Munich", nation: "Germany", position: "Midfielder (MF)", age: 27, appearances: 32, minutes: 2760, goals: 9, assists: 12, shots: 52, passAccuracy: 90.1, rating: 8.0 },
+{ name: "Adrian Lopez", club: "Atletico Madrid", nation: "Spain", position: "Goalkeeper (GK)", age: 30, appearances: 36, minutes: 3240, goals: 0, assists: 0, shots: 0, passAccuracy: 72.5, rating: 7.1 },
+{ name: "Samuel Boateng", club: "Borussia Dortmund", nation: "Ghana", position: "Forward (FW)", age: 21, appearances: 26, minutes: 1980, goals: 13, assists: 8, shots: 61, passAccuracy: 75.8, rating: 7.4 },
+{ name: "Luca Bianchi", club: "AC Milan", nation: "Italy", position: "Defender (DF)", age: 28, appearances: 30, minutes: 2660, goals: 2, assists: 2, shots: 12, passAccuracy: 85.3, rating: 7.1 },
+{ name: "Hiroshi Tanaka", club: "Juventus", nation: "Japan", position: "Midfielder (MF)", age: 24, appearances: 33, minutes: 2870, goals: 5, assists: 13, shots: 41, passAccuracy: 87.6, rating: 7.7 },
+{ name: "Carlos Mendes", club: "Real Madrid", nation: "Portugal", position: "Forward (FW)", age: 29, appearances: 34, minutes: 2940, goals: 24, assists: 10, shots: 108, passAccuracy: 81.9, rating: 8.7 },
+{ name: "Felix Andersen", club: "Barcelona", nation: "Denmark", position: "Defender (DF)", age: 26, appearances: 29, minutes: 2510, goals: 1, assists: 6, shots: 9, passAccuracy: 88.8, rating: 7.5 },
+{ name: "Jamal Carter", club: "Bayer Leverkusen", nation: "USA", position: "Midfielder (MF)", age: 23, appearances: 31, minutes: 2580, goals: 8, assists: 9, shots: 47, passAccuracy: 79.5, rating: 7.3 }
+];
